@@ -17,10 +17,10 @@ export default function FindStationModal({ isOpen, onClose }) {
     setTimeout(() => {
       setIsScanning(false);
       setResults([
-        { id: 1, name: 'EvoDrive Центральная', distance: '1.2 км', available: true, image: '/stations/1.png', desc: 'Флагманская АЗС в центре города. Доступны АИ-100, АИ-95 и быстрые зарядки. Работает круглосуточная кофейня и зона отдыха с панорамными окнами.' },
-        { id: 2, name: 'EvoDrive Пригородная', distance: '5.8 км', available: true, image: '/stations/2.png', desc: 'Удобная станция в спальном районе. Полный спектр топлива и просторная парковка. В магазине всегда свежая выпечка и горячий кофе.' },
-        { id: 3, name: 'EvoDrive Трасса М4', distance: '12.4 км', available: true, image: '/stations/3.png', desc: 'Крупный заправочный комплекс на шоссе. Большая стоянка для большегрузов, душ, ресторан и сверхбыстрые зарядные терминалы.' },
-        { id: 4, name: 'EvoDrive Сити-Парк', distance: '15.1 км', available: false, image: '/stations/4.png', desc: 'Современная городская станция с акцентом на экологичность. Мойка самообслуживания, станция подкачки шин и премиальный магазин.' },
+        { id: 1, name: 'EvoDrive Центральная', distance: '1.2 км', available: true, image: `${import.meta.env.BASE_URL}stations/1.png`, desc: 'Флагманская АЗС в центре города. Доступны АИ-100, АИ-95 и быстрые зарядки. Работает круглосуточная кофейня и зона отдыха с панорамными окнами.' },
+        { id: 2, name: 'EvoDrive Пригородная', distance: '5.8 км', available: true, image: `${import.meta.env.BASE_URL}stations/2.png`, desc: 'Удобная станция в спальном районе. Полный спектр топлива и просторная парковка. В магазине всегда свежая выпечка и горячий кофе.' },
+        { id: 3, name: 'EvoDrive Трасса М4', distance: '12.4 км', available: true, image: `${import.meta.env.BASE_URL}stations/3.png`, desc: 'Крупный заправочный комплекс на шоссе. Большая стоянка для большегрузов, душ, ресторан и сверхбыстрые зарядные терминалы.' },
+        { id: 4, name: 'EvoDrive Сити-Парк', distance: '15.1 км', available: false, image: `${import.meta.env.BASE_URL}stations/4.png`, desc: 'Современная городская станция с акцентом на экологичность. Мойка самообслуживания, станция подкачки шин и премиальный магазин.' },
       ]);
     }, 1500);
   };

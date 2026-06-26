@@ -38,7 +38,7 @@ export default function About() {
             
             <div style={{ display: 'flex', alignItems: 'center', gap: '20px' }}>
               <div style={{ width: '70px', height: '70px', borderRadius: '50%', overflow: 'hidden', border: '2px solid var(--accent-color)', padding: '2px' }}>
-                <img src="/ceo.png" alt="Алекс Рентон, CEO" style={{ width: '100%', height: '100%', objectFit: 'cover', borderRadius: '50%' }} />
+                <img src={`${import.meta.env.BASE_URL}ceo.png`} alt="Алекс Рентон, CEO" style={{ width: '100%', height: '100%', objectFit: 'cover', borderRadius: '50%' }} />
               </div>
               <div>
                 <div style={{ fontWeight: 600, fontSize: '1.2rem', color: 'var(--text-main)' }}>Алекс Рентон</div>
