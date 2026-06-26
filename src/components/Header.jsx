@@ -1,0 +1,26 @@
+import { motion } from 'framer-motion';
+import ThemeToggle from './ThemeToggle';
+
+export default function Header({ theme, toggleTheme }) {
+  return (
+    <header className="header-glass">
+      <div className="container" style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
+        <div style={{ display: 'flex', alignItems: 'center', gap: '12px', cursor: 'pointer' }} onClick={() => window.scrollTo(0,0)}>
+          <img src="/logo.svg" alt="EvoDrive Logo" style={{ width: '40px', height: '40px', objectFit: 'contain' }} />
+          <h2 style={{ margin: 0, fontSize: '1.8rem', color: 'var(--text-main)' }}>
+            EvoDrive
+          </h2>
+        </div>
+        
+        <nav className="header-nav">
+          <a href="#about">О нас</a>
+          <a href="#fuel">Продукты</a>
+          <a href="#services">Сервисы</a>
+          <a href="#locations">Локации</a>
+        </nav>
+
+        <ThemeToggle theme={theme} toggleTheme={toggleTheme} />
+      </div>
+    </header>
+  );
+}
